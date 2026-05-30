@@ -1,0 +1,6 @@
+{
+  "name": "VJGamero & Asociados",
+  "description": "Sitio web de gala y consultoría legal premium para el prestigioso Escritorio Jurídico VJGamero&Asociados, especializado en derecho penal, civil, mercantil, laboral e inmobiliario.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

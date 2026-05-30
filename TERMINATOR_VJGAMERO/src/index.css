@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,850;0,900;1,400;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-gold-50: #fbf9f4;
+  --color-gold-100: #f5eedc;
+  --color-gold-200: #ebd9b5;
+  --color-gold-300: #dec18a;
+  --color-gold-400: #cea35e;
+  --color-gold-500: #bfa054;
+  --color-gold-600: #997d39;
+  --color-gold-700: #7d632c;
+  --color-gold-800: #5c4820;
+  --color-gold-900: #423216;
+  
+  --color-cream-100: #f9f7f0;
+  --color-cream-200: #f1ebd8;
+  --color-cream-300: #e5dbbe;
+  --color-cream-400: #d8cc8b;
+  --color-cream-500: #c1b370;
+  --color-cream-900: #38331d;
+}
+
+/* Custom scrollbars and sleek utility animations */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #7d632c;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #cea35e;
+}
+
+/* Custom keyframes for premium transitions */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideLeft {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(24px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slowSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes slowSpinReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes luxuryGlow {
+  0%, 100% { opacity: 0.15; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(1.08); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-left {
+  animation: slideLeft 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slow-spin {
+  animation: slowSpin 30s linear infinite;
+}
+
+.animate-slow-spin-reverse {
+  animation: slowSpinReverse 25s linear infinite;
+}
+
+.animate-luxury-glow {
+  animation: luxuryGlow 4s ease-in-out infinite;
+}
+
+/* Hide print layout elements by default and reveal on print request window */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .printable-receipt, .printable-receipt * {
+    visibility: visible;
+  }
+  .printable-receipt {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: white !important;
+    color: black !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+  .printable-receipt tr {
+    border-color: #ddd !important;
+  }
+  .printable-receipt text-zinc-300, .printable-receipt text-zinc-400, .printable-receipt text-zinc-500 {
+    color: #444 !important;
+  }
+  .printable-receipt span, .printable-receipt td {
+    color: black !important;
+  }
+}
