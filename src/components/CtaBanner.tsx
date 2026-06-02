@@ -66,11 +66,11 @@ export default function CtaBanner({ onOpenBooking }: CtaBannerProps) {
 
             {/* Secondary Direct Call Button */}
             <a
-              href="tel:02129625972"
-              className="px-8 py-5.5 bg-zinc-950 hover:bg-zinc-900 text-gold-300 hover:text-white font-bold text-xs uppercase tracking-widest rounded-sm border-2 border-gold-500/30 hover:border-gold-400/65 backdrop-blur-md transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer"
+              href="tel:+584166187965"
+              className="px-8 py-5.5 bg-zinc-950 hover:bg-zinc-900 text-gold-300 hover:text-white font-bold text-xs uppercase tracking-widest rounded-sm border-2 border-gold-500/30 hover:border-gold-400/65 backdrop-blur-md transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer text-center"
             >
-              <PhoneCall className="w-4 h-4" />
-              <span>Llamada Urgente</span>
+              <PhoneCall className="w-4 h-4 text-gold-500 animate-pulse" />
+              <span>Llamada Urgente: +58 416-6187965</span>
             </a>
           </div>
 

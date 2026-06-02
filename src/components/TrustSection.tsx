@@ -152,11 +152,11 @@ export default function TrustSection({ onOpenBooking }: TrustSectionProps) {
                 </button>
                 
                 <a
-                  href="tel:02129625972"
+                  href="tel:+584166187965"
                   className="w-full py-3.5 bg-zinc-950/80 hover:bg-zinc-900 border border-zinc-800 hover:border-gold-500/40 text-gold-300 hover:text-white font-bold text-xs uppercase tracking-widest rounded-sm transition-all text-center flex items-center justify-center gap-2 cursor-pointer"
                 >
-                  <PhoneCall className="w-4 h-4 text-gold-500" />
-                  <span>Llamar al Despacho: La Lagunita</span>
+                  <PhoneCall className="w-4 h-4 text-gold-500 animate-pulse" />
+                  <span>Contacto Directo: +58 416-6187965</span>
                 </a>
               </div>
             </div>

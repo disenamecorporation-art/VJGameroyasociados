@@ -185,20 +185,23 @@ export default function App() {
             {/* Column C: Office directories */}
             <div className="md:col-span-4 space-y-4">
               <h4 className="text-xs font-mono uppercase tracking-widest text-gold-400 font-bold">
-                Despacho Central Miranda
+                Contactos y Despacho Miranda
               </h4>
               <p className="text-xs text-zinc-400 font-light leading-relaxed select-text">
-                C.C. Lomas de La Lagunita, Piso 1, Ofic. 01-5, La Lagunita, Municipio El Hatillo. Tlf: 0212-9625972.
+                Central Lomas de La Lagunita, El Hatillo y Buenaventura, Guatire.
               </p>
-              <p className="text-xs text-zinc-400 font-light leading-relaxed select-text">
-                C.C. Buenaventura, Sector Expoventura, Piso 1, Local CD1-4, Guatire. Tlf: 0212-3810315.
+              <p className="text-xs text-zinc-350 select-text flex items-center gap-2 font-mono">
+                📞 <a href="tel:+584166187965" className="hover:text-gold-400 transition-colors font-bold">+58 416-6187965</a>
               </p>
-              <div className="pt-2">
+              <p className="text-xs text-zinc-350 select-text flex items-center gap-2 font-mono">
+                💬 <a href="https://wa.me/584166187965" target="_blank" rel="noopener noreferrer" className="hover:text-gold-400 transition-colors font-bold">Enviar WhatsApp</a>
+              </p>
+              <div className="pt-1">
                 <a
                   href="mailto:vjgameroyasociados@hotmail.com"
                   className="inline-flex items-center gap-2 text-xs text-gold-500 hover:text-gold-400 transition-all font-mono"
                 >
-                  <Mail className="w-4 h-4" />
+                  <Mail className="w-3.5 h-3.5" />
                   <span>vjgameroyasociados@hotmail.com</span>
                 </a>
               </div>

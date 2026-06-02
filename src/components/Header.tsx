@@ -96,11 +96,11 @@ export default function Header({ onOpenBooking, activeTab, onTabChange }: Header
             {/* CTA action buttons */}
             <div className="hidden lg:flex items-center gap-6">
               <a
-                href="tel:02129625972"
+                href="tel:+584166187965"
                 className="flex items-center gap-2 text-zinc-300 hover:text-gold-400 transition-colors text-xs font-mono tracking-wider"
               >
                 <PhoneCall className="w-4.5 h-4.5 text-gold-500 animate-pulse" />
-                <span>0212-9625972</span>
+                <span>+58 416-6187965</span>
               </a>
               <button
                 onClick={onOpenBooking}
@@ -174,18 +174,20 @@ export default function Header({ onOpenBooking, activeTab, onTabChange }: Header
           </p>
           <div className="grid grid-cols-2 gap-4">
             <a
-              href="tel:02129625972"
+              href="tel:+584166187965"
               className="flex flex-col items-center justify-center p-3.5 bg-zinc-900 border border-zinc-800 rounded text-center text-zinc-300 hover:text-gold-400 transition-colors"
             >
-              <span className="text-[10px] text-gold-500 uppercase tracking-wider mb-1">La Lagunita</span>
-              <span className="text-xs font-mono font-medium">0212-9625972</span>
+              <span className="text-[10px] text-gold-500 uppercase tracking-wider mb-1">Llamada Urgente</span>
+              <span className="text-xs font-mono font-medium">+58 416-6187965</span>
             </a>
             <a
-              href="tel:02123810315"
+              href="https://wa.me/584166187965"
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex flex-col items-center justify-center p-3.5 bg-zinc-900 border border-zinc-800 rounded text-center text-zinc-300 hover:text-gold-400 transition-colors"
             >
-              <span className="text-[10px] text-gold-500 uppercase tracking-wider mb-1">Guatire</span>
-              <span className="text-xs font-mono font-medium">0212-3810315</span>
+              <span className="text-[10px] text-gold-500 uppercase tracking-wider mb-1">WhatsApp</span>
+              <span className="text-xs font-mono font-medium">+58 416-6187965</span>
             </a>
           </div>
 

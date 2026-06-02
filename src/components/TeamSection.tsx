@@ -27,7 +27,7 @@ export default function TeamSection({ onOpenBooking }: TeamSectionProps) {
       case 'victor-julio-gamero-castro':
         return 'object-[center_16%]';
       case 'elizabeth-garcia-gamero':
-        return isCircle ? 'object-[center_35%]' : 'object-[center_17%]';
+        return 'object-[center_20%]';
       default:
         return 'object-center';
     }
