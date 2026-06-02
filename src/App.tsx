@@ -208,7 +208,7 @@ export default function App() {
           {/* Copyright division */}
           <div className="border-t border-zinc-900 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] text-zinc-500">
             <p className="text-center sm:text-left select-all">
-              © {new Date().getFullYear()} VJGamero&amp;Asociados Escritorio Jurídico. Todos los derechos reservados.
+              © {new Date().getFullYear()} VJGamero&amp;Asociados Escritorio Jurídico. Hecho por Legaint Corporation. Todos los derechos reservados.
             </p>
             <div className="flex items-center gap-6">
               <button

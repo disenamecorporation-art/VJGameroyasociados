@@ -336,23 +336,34 @@ export const TEAM_MEMBERS: TeamMember[] = [
     role: 'Abogada Asociada',
     phones: ['0212-9625972'],
     email: 'vjgameroyasociados@hotmail.com',
-    experienceYears: 10,
+    experienceYears: 11,
     avatarBgColor: 'bg-neutral-900 border border-amber-500/20 text-yellow-600',
-    about: 'Especializada en derecho societario y secretariado legal de corporaciones. Asegura el mantenimiento pulcro de libros de actas de asambleas, auditoría de constitución y actualización registral permanente.',
+    imageUrl: 'https://i.postimg.cc/N0bRG89T/Whats-App-Image-2026-06-01-at-19-39-49.jpg',
+    about: 'Socia asociada con una destacada práctica en derecho migratorio, societario y corporativo internacional. Cuenta con experiencia en firmas legales pioneras en Santiago de Chile y Caracas, asesorando en constitución de sociedades, reorganizaciones mercantiles, liquidaciones concursales, recursos de amparo migratorio y cobro de boletas de garantías contractuales. Asimismo, es la fundadora de la iniciativa de consultoría "Migrando Juntos".',
     curriculum: [
       {
-        sectionTitle: 'Especializaciones',
+        sectionTitle: 'Educación & Proyectos',
         items: [
-          'Derecho Societario, Registro Mercantil e Impuestos Corporativos.',
-          'Gestión y resguardo de la legalidad de libros oficiales de accionistas.'
+          'Universidad Central de Venezuela: Licenciada en Derecho, Título obtenido: ABOGADA (Enero 2010 - Diciembre 2015).',
+          'Pontificia Universidad Católica / Universidad Andrés Bello (Santiago, Chile): Cursos de educación superior complementarios (Noviembre 2021 - Junio 2022).',
+          'Estudio de Idiomas: Inglés - Nivel básico / Formación de idiomas en Políglota (Actualmente cursando).',
+          'Iniciativa "Migrando Juntos": Creadora y Directora del programa de consultoría integral y asesoría especialista en Derecho Migratorio.'
         ]
       },
       {
-        sectionTitle: 'Práctica Profesional',
+        sectionTitle: 'Experiencia Laboral & Corporativa (Chile)',
         items: [
-          'Tramitación de ampliaciones de capital, venta de acciones y otorgamiento de poderes mercantiles.',
-          'Constitución de sociedades con adecuaciones para la protección del inversionista.',
-          'Coordinación ante notarios públicos de la protocolización rápida y segura de actas.'
+          'SANDAV BPO SPA (Santiago, Chile): Abogada Consultora (Marzo 2022 - Octubre 2022). Constitución, modificación y disolución de sociedades, asesoramiento jurídico en el área laboral, migratorio, corporativo y civil.',
+          'Juicio Chile (Santiago de Chile): Consultora Legal especialista en Extranjería (Noviembre 2021 - Junio 2022). Elaboración de Recursos de Amparo y de Protección Constitucional y asesoría en Derecho Migratorio.',
+          'Corredoras de Seguros Grupo Insuex (Santiago, Chile): Especialista en Gestión Legal (Julio 2021 - Febrero 2022). Cobranza y cobro regular de boletas de garantía a beneficiarios y dirección jurídica en liquidaciones de siniestros.',
+          'Conejeos & Cia (Santiago, Chile): Asistente de Liquidaciones (Septiembre 2020 - Junio 2021). Asistencia técnica integral en procedimientos de Liquidación Voluntaria de Personas Naturales y Jurídicas chilenas.',
+          'Cobgestión / Tanner Financieros (Santiago, Chile): Coordinadora de Cartera Legal (Agosto 2019 - Noviembre 2019). Dirección del procedimiento ejecutivo de cobro de pagarés y control de medidas cautelares de incautaciones de vehículos.'
+        ]
+      },
+      {
+        sectionTitle: 'Carrera Profesional (Venezuela)',
+        items: [
+          'Estudio Jurídico Tamayo-Tamayo (Caracas, Venezuela): Abogada Litigante (Enero 2015 - Diciembre 2016). Defensa de causas y representación judicial penal ante tribunales bajo las normas del sistema acusatorio venezolano.'
         ]
       }
     ]
@@ -407,26 +418,46 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'elizabeth-garcia-gamero',
     name: 'Sra. Elizabeth García de Gamero',
-    role: 'Socia Administradora',
+    role: 'Administradora Socia',
     phones: ['0212-9625972'],
     email: 'vjgameroyasociados@hotmail.com',
-    experienceYears: 22,
+    experienceYears: 37,
     avatarBgColor: 'bg-neutral-900 border border-amber-500/20 text-yellow-600',
-    about: 'Encargada del pilar administrativo y financiero de la firma. Su visión gerencial garantiza la optimización de los servicios de cara a las expectativas comerciales, asegurando transparencia absoluta en el manejo operativo.',
+    imageUrl: 'https://i.postimg.cc/P5Wm9ndg/image.png',
+    about: 'Socia administradora de la firma, licenciada en Administración Comercial por la Universidad Santa María, con más de 35 años de trayectoria gerencial, financiera y comercial. Ha dirigido departamentos de tesorería y compras internacionales de grandes corporaciones retail (con negociaciones presenciales directas en EE.UU., España, México, Colombia y Perú) y posee certificación oficial como asesora inmobiliaria.',
     curriculum: [
       {
-        sectionTitle: 'Especializaciones',
+        sectionTitle: 'Estudios & Formación Universitaria',
         items: [
-          'Administración de Empresas Jurídicas, Relaciones Institucionales y Presupuestos.',
-          'Atención personalizada y protocolar a clientes corporativos premium.'
+          'Licenciada en Administración Comercial por la Universidad Santa María (Período Académico 1982-1987).',
+          'Asesora Inmobiliaria Certificada (RIV BR El Cafetal, Junio 2024).'
         ]
       },
       {
-        sectionTitle: 'Práctica Directiva',
+        sectionTitle: 'Experiencia Laboral & Directiva',
         items: [
-          'Coordinación de operaciones en las sedes de La Lagunita y Guatire.',
-          'Gestión y auditoría del capital humano interno del escritorio jurídico.',
-          'Planeación presupuestaria e inversión en tecnología de digitalización legal.'
+          'Administradora General en el Escritorio Jurídico VJGamero y Asociados (Desde el año 2011 hasta la actualidad).',
+          'Asesora Inmobiliaria Certificada en RIV BR El Cafetal (Junio 2024 - Actualidad).',
+          'Directora General de Inversiones Bebieli 05 C.A. (Período 2022 - Actualidad).',
+          'Directora y Propietaria de Inversiones Pegar 1800, C.A.: Venta al detal de productos de hogar, C.C. Plaza Las Américas, El Cafetal (Período 2004 - 2024).',
+          'Jefe de Finanzas en Centro Beco, C.A. (Año 2003 - Año 2004): Supervisión directa de las áreas de Tesorería, presupuestos y control de cuentas por pagar nacionales e internacionales.',
+          'Jefe de Compras en Centro Beco, C.A. (Abril 1999 - Julio 2003): Supervisión de personal de compradores, estadísticas mensuales, negociaciones y compras en el exterior (Perú, Colombia, España, E.E.U.U., México), captación de nuevos proveedores y desarrollo de planes estratégicos de ventas.',
+          'Compradora Sénior en Centro Beco, C.A. (Julio 1994 - Abril 1999): Negociación nacional e internacional, desarrollo de líneas textiles, presupuestos, rebajas, inventarios e inspección del surtido en tiendas.',
+          'Administradora en Bio Tours GBS, C.A. (Febrero 1989 - Julio 1994): Pago de gastos operacionales y administrativos, manejo de cuentas bancarias bimonetarias (Bolívares y Dólares), elaboración de flujos de caja proyectados, cobranzas y presupuestos anuales.'
+        ]
+      },
+      {
+        sectionTitle: 'Cursos & Adiestramiento de Campo',
+        items: [
+          'Curso Introductorio a los Bienes Raíces (CIBIR) en la Cámara Inmobiliaria Metropolitana (30 horas académicas, Mayo 2024).',
+          'Taller de Introducción al Catastro Urbano (Mayo 2024) y Desarrollo Inmobiliario en el Sector Turístico (Carlos Pérez Schael, Mayo 2024).',
+          'Técnicas Presupuestarias y Flujo de Caja Proyectado por Ldeprocop (16 horas, Septiembre 2003).',
+          'Taller de Auditoría Interna (Centro de Adiestramiento de Ejecutivos, 1990 - 20 horas) y Curso de Presupuestos y Control Presupuestario (CAE, 1990 - 20 horas).',
+          'Seminario sobre Verificación de Importaciones y Control Cambiario (Consecomercio, Agosto 2003) y Curso de Logística Internacional (Y.S.A. Business World & Asociados C.A.).',
+          'Cursos INCE de Legislación Laboral (1996 - 20 horas) y Dirección de Reuniones (1996 - 20 horas).',
+          'Administración de Compras (Codado, 1996 - 24 horas) e Habilidades para Negociar - Yo Gano Tu Ganas (Inested, 1996 - 24 horas).',
+          'Programas de Supervisión de Liderazgo (D.Hoy, 1996), Administración del Tiempo, Formación de Equipos (Rebolledo, Pinto & Asociados, 1996) e Interpretación de Mercadeo Visual (Caracas - New York, 1999).',
+          'Supervisión Proactiva y Gerencia Integral (Centro Beco, Mayo 1998) y Análisis de Problemas e Hipótesis de Toma de Decisiones (Dorth, 1996 - 16 horas).'
         ]
       }
     ]

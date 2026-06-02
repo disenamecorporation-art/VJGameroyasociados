@@ -14,7 +14,7 @@ export default function TeamSection({ onOpenBooking }: TeamSectionProps) {
   const activeMember = TEAM_MEMBERS.find((m) => m.id === activeMemberId) || TEAM_MEMBERS[0];
 
   // Helper to align head positioning properly for each photograph if needed
-  const getObjectPosition = (id: string) => {
+  const getObjectPosition = (id: string, isCircle: boolean = false) => {
     switch(id) {
       case 'vicely-gamero-garcia':
         return 'object-[center_20%]';
@@ -27,7 +27,7 @@ export default function TeamSection({ onOpenBooking }: TeamSectionProps) {
       case 'victor-julio-gamero-castro':
         return 'object-[center_16%]';
       case 'elizabeth-garcia-gamero':
-        return 'object-[center_17%]';
+        return isCircle ? 'object-[center_35%]' : 'object-[center_17%]';
       default:
         return 'object-center';
     }
@@ -88,7 +88,7 @@ export default function TeamSection({ onOpenBooking }: TeamSectionProps) {
                         alt={member.name}
                         className={`w-full h-full object-cover transition-transform duration-500 rounded-full ${
                           isActive ? 'scale-105 grayscale-0' : 'grayscale-[40%] group-hover:grayscale-0 group-hover:scale-105'
-                        } ${getObjectPosition(member.id)}`}
+                        } ${getObjectPosition(member.id, true)}`}
                         referrerPolicy="no-referrer"
                       />
                     ) : (
