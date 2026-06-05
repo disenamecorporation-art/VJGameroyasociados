@@ -8,11 +8,13 @@ import CtaBanner from './components/CtaBanner';
 import TrustSection from './components/TrustSection';
 import ScrollParallaxDecoration from './components/ScrollParallaxDecoration';
 import ContactSection from './components/ContactSection';
+import BookingModal from './components/BookingModal';
 import { Scale, ShieldCheck, Users, MapPin, Mail, ArrowUp } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<'especialidades' | 'nosotros' | 'equipo' | 'sedes'>('especialidades');
+  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   const handleTabChange = (tabId: 'especialidades' | 'nosotros' | 'equipo' | 'sedes') => {
     setActiveTab(tabId);
@@ -32,7 +34,7 @@ export default function App() {
   };
 
   const handleOpenBooking = () => {
-    handleTabChange('sedes');
+    setIsBookingModalOpen(true);
   };
 
   return (
@@ -225,6 +227,9 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      {/* Premium Booking Modal Popup */}
+      <BookingModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>
   );
 }

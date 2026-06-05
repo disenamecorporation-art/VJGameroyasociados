@@ -97,7 +97,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     experienceYears: 46,
     isFounder: true,
     avatarBgColor: 'bg-amber-950/40 text-amber-500 border border-amber-500/30',
-    imageUrl: 'https://i.postimg.cc/90FG4dVj/Whats-App-Image-2026-05-28-at-20-31-14.jpg',
+    imageUrl: 'https://i.postimg.cc/k5hTqGT9/Whats-App-Image-2026-06-03-at-09-20-20.jpg',
     about: 'Fundador de VJGamero&Asociados, prestó servicios en el Sistema de Justicia Penal de Venezuela por un lapso consecutivo de 31 años, ejerciendo posiciones de máxima jerarquía como Fiscal del Ministerio Público y Juez de Primera Instancia en lo Penal. Con más de 15 años en el libre ejercicio profesional posterior, lidera la firma con un estándar incondicional de ética, mística y prestigio académico.',
     curriculum: [
       {
@@ -159,7 +159,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     email: 'vjgameroyasociados@hotmail.com',
     experienceYears: 12,
     avatarBgColor: 'bg-neutral-900 border border-amber-500/20 text-yellow-600',
-    imageUrl: 'https://i.postimg.cc/nrcvs4ZF/Whats-App-Image-2026-05-28-at-20-32-30-(3).jpg',
+    imageUrl: 'https://i.postimg.cc/5tksbysC/Whats-App-Image-2026-06-03-at-09-17-55.jpg',
     about: 'Socia principal de la firma, especialista en Derecho Inmobiliario y Corporativo. Cuenta con una sólida trayectoria que fusiona el ámbito legal penal, habiéndose desempeñado como Abogada Adjunta en la Dirección Técnico Científica y de Investigaciones del Ministerio Público de Venezuela, con el área corporativa e inmobiliaria internacional, destacando su gerencia general en prestigiosas franquicias de bienes raíces de Panamá y su certificación oficial por la Cámara Inmobiliaria de Venezuela y la Universidad Católica Andrés Bello (UCAB).',
     curriculum: [
       {
@@ -203,7 +203,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     email: 'vjgameroyasociados@hotmail.com',
     experienceYears: 40,
     avatarBgColor: 'bg-neutral-900 border border-amber-500/20 text-yellow-600',
-    imageUrl: 'https://i.postimg.cc/gjkvwVdG/Whats-App-Image-2026-05-28-at-20-32-30-(1).jpg',
+    imageUrl: 'https://i.postimg.cc/8CnZNcZr/Whats-App-Image-2026-06-03-at-09-18-14.jpg',
     about: 'Juez de Primera Instancia Penal Titular Jubilada del Área Metropolitana de Caracas. Cuenta con una trayectoria ininterrumpida y sólida en la magistratura judicial de Venezuela que abarca desde juzgados de parroquia, distritos y de control, hasta funciones de Superior y Corte de Apelaciones en múltiples estados de la República. Combina esta insuperable experiencia en el Poder Judicial con su práctica actual en libre ejercicio de la abogacía, coach jurídico y relaciones de conciliación, mediación familiar y resolución extrajudicial de conflictos penales o civiles.',
     curriculum: [
       {
@@ -247,7 +247,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     email: 'vjgameroyasociados@hotmail.com',
     experienceYears: 29,
     avatarBgColor: 'bg-neutral-900 border border-amber-500/20 text-yellow-600',
-    imageUrl: 'https://i.postimg.cc/QCxpBQsh/Whats-App-Image-2026-05-28-at-20-32-30-(2).jpg',
+    imageUrl: 'https://i.postimg.cc/rpYfMsfV/Whats-App-Image-2026-06-03-at-09-19-48.jpg',
     about: 'Socio consultor con una sobresaliente formación académica nacional e internacional y sólida práctica en el Poder Judicial. Ha desempeñado importantes funciones en la magistratura venezolana, ejerciéndose como Juez Accidental de la Corte Segunda de lo Contencioso Administrativo, Juez de Tribunal Superior Civil y como Abogado Asistente en la Sala Electoral del Tribunal Supremo de Justicia por un lapso consecutivo de 6 años. Asimismo, posee una dilatada carrera docente universitaria impartiendo la cátedra de Derecho Mercantil.',
     curriculum: [
       {
@@ -282,7 +282,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     email: 'vjgameroyasociados@hotmail.com',
     experienceYears: 37,
     avatarBgColor: 'bg-neutral-900 border border-amber-500/20 text-yellow-600',
-    imageUrl: 'https://i.postimg.cc/1X5pgGPR/Whats-App-Image-2026-05-28-at-20-34-11.jpg',
+    imageUrl: 'https://i.postimg.cc/0NHVPjVN/Whats-App-Image-2026-06-03-at-09-19-03.jpg',
     about: 'Socio de la firma con una sobresaliente trayectoria en la Fiscalía General de la República y el Poder Judicial. Ejerció funciones de máxima confianza en juzgados de lo contencioso administrativo y como Fiscal titular de la circunscripción judicial del Estado Miranda por un lapso consecutivo de 10 años, además de actuar como Juez Accidental de la Corte de Apelaciones. Combina su práctica actual en libre ejercicio penal y civil con una distinguida trayectoria en docencia universitaria y de oficiales del Estado (EFOFAC).',
     curriculum: [
       {
@@ -338,7 +338,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     email: 'vjgameroyasociados@hotmail.com',
     experienceYears: 11,
     avatarBgColor: 'bg-neutral-900 border border-amber-500/20 text-yellow-600',
-    imageUrl: 'https://i.postimg.cc/N0bRG89T/Whats-App-Image-2026-06-01-at-19-39-49.jpg',
+    imageUrl: 'https://i.postimg.cc/TwLCwxs3/Whats-App-Image-2026-06-03-at-09-16-23.jpg',
     about: 'Socia asociada con una destacada práctica en derecho migratorio, societario y corporativo internacional. Cuenta con experiencia en firmas legales pioneras en Santiago de Chile y Caracas, asesorando en constitución de sociedades, reorganizaciones mercantiles, liquidaciones concursales, recursos de amparo migratorio y cobro de boletas de garantías contractuales. Asimismo, es la fundadora de la iniciativa de consultoría "Migrando Juntos".',
     curriculum: [
       {
@@ -376,7 +376,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     email: 'vjgameroyasociados@hotmail.com',
     experienceYears: 12,
     avatarBgColor: 'bg-neutral-900 border border-amber-500/20 text-yellow-600',
-    imageUrl: 'https://i.postimg.cc/BbQx8Tsq/Whats-App-Image-2026-05-28-at-20-32-30.jpg',
+    imageUrl: 'https://i.postimg.cc/0NHVPjV5/Whats-App-Image-2026-06-03-at-09-19-28.jpg',
     about: 'Socio de la firma con una vasta formación multidisciplinaria que combina la ingeniería de sistemas y el derecho corporativo. Se desempeña en la actualidad como Abogado Asociado y profesional inmobiliario liderando el agente de bienes raíces de la firma, InmobiliaDreams. Cuenta con una amplia experiencia comercial, de gerencia y de consultoría inmobiliaria y de negocios a nivel nacional e internacional.',
     curriculum: [
       {
@@ -417,13 +417,13 @@ export const TEAM_MEMBERS: TeamMember[] = [
   },
   {
     id: 'elizabeth-garcia-gamero',
-    name: 'Sra. Elizabeth García de Gamero',
+    name: 'Lcda. Elizabeth García de Gamero',
     role: 'Administradora Socia',
     phones: ['+58 416-6187965'],
     email: 'vjgameroyasociados@hotmail.com',
     experienceYears: 37,
     avatarBgColor: 'bg-neutral-900 border border-amber-500/20 text-yellow-600',
-    imageUrl: 'https://i.postimg.cc/KzwMgy6V/elizabethgamero.jpg',
+    imageUrl: 'https://i.postimg.cc/SKtgkRgN/Whats-App-Image-2026-06-03-at-09-18-35.jpg',
     about: 'Socia administradora de la firma, licenciada en Administración Comercial por la Universidad Santa María, con más de 35 años de trayectoria gerencial, financiera y comercial. Ha dirigido departamentos de tesorería y compras internacionales de grandes corporaciones retail (con negociaciones presenciales directas en EE.UU., España, México, Colombia y Perú) y posee certificación oficial como asesora inmobiliaria.',
     curriculum: [
       {

@@ -97,6 +97,7 @@ export default function TeamSection({ onOpenBooking }: TeamSectionProps) {
                           .replace('Dr. ', '')
                           .replace('Abg. ', '')
                           .replace('Sra. ', '')
+                          .replace('Lcda. ', '')
                           .split(' ')
                           .slice(0, 2)
                           .map((w) => w[0])
@@ -120,7 +121,7 @@ export default function TeamSection({ onOpenBooking }: TeamSectionProps) {
                       isActive ? 'text-gold-400 font-bold' : 'text-zinc-300 group-hover:text-white'
                     }`}
                   >
-                    {member.name.replace('Dr. ', '').replace('Abg. ', '').replace('Sra. ', '').split(' ').slice(0, 2).join(' ')}
+                    {member.name.split(' ').slice(0, 2).join(' ')}
                   </span>
                   <span
                     className={`text-[8px] sm:text-[9px] font-mono uppercase tracking-wider mt-1 transition-colors ${
@@ -169,6 +170,7 @@ export default function TeamSection({ onOpenBooking }: TeamSectionProps) {
                           .replace('Dr. ', '')
                           .replace('Abg. ', '')
                           .replace('Sra. ', '')
+                          .replace('Lcda. ', '')
                           .split(' ')
                           .slice(0, 2)
                           .map((w) => w[0])

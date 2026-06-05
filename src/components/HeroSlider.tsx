@@ -33,7 +33,7 @@ export default function HeroSlider({ onOpenBooking }: HeroSliderProps) {
       badgeIcon: <Award className="w-4 h-4 text-gold-400" />
     },
     {
-      image: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&q=80&w=1920',
+      image: 'https://i.postimg.cc/MTHKfP00/Bannerwebvj2.png',
       title: 'Excelencia que Pasa de Generación en Generación',
       subtitle: 'Relaciones de confianza y ética profesional a largo plazo fundamentadas en resultados impecables.',
       badge: 'Prestigio & Responsabilidad',
